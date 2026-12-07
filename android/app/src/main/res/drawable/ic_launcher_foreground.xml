@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Plate rim -->
+    <path
+        android:fillColor="#D7F36A"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <!-- Plate -->
+    <path
+        android:fillColor="#F4F7F2"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Inner ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#245744"
+        android:strokeWidth="1.8"
+        android:pathData="M54,54m-14.5,0a14.5,14.5 0,1 1,29 0a14.5,14.5 0,1 1,-29 0" />
+    <!-- Fork tines -->
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M22.5,34h2.2v12h-2.2z" />
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M26.4,34h2.2v12h-2.2z" />
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M30.3,34h2.2v12h-2.2z" />
+    <!-- Fork stem -->
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M26.2,44h2.6v28c0,1.2 -1,2.2 -2.2,2.2h-0.2c-1.2,0 -2.2,-1 -2.2,-2.2V44h2z" />
+    <!-- Knife blade -->
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M78,36 L83.5,40 80.5,54 75.5,54z" />
+    <!-- Knife handle -->
+    <path
+        android:fillColor="#16352B"
+        android:pathData="M76.4,52h2.6v20c0,1.2 -1,2.2 -2.2,2.2h-0.2c-1.2,0 -2.2,-1 -2.2,-2.2V52h2z" />
+</vector>

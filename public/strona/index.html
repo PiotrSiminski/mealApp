@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Posiłki na telefon: plan tygodnia, dania, lista zakupów i spiżarnia. Dane zostają na urządzeniu." />
+    <meta name="theme-color" content="#e7efe8" />
+    <title>Posiłki — plan tygodnia, zakupy i spiżarnia</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/strona/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#tresc">Przejdź do treści</a>
+    <header class="site-header">
+      <a class="mark" href="#tresc">Posiłki</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Główna nawigacja">
+        <a href="#plan">Plan</a>
+        <a href="#spizarnia">Spiżarnia</a>
+        <a href="#prywatnosc">Prywatność</a>
+        <a href="#podglad">Podgląd</a>
+      </nav>
+    </header>
+
+    <main id="tresc">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Aplikacja na telefon</p>
+          <h1 id="hero-title">Tydzień jedzenia, zanim staniesz przy garach.</h1>
+          <p class="lead">Śniadanie, obiad, kolacja i przekąska mają swoje miejsce. Dania znają składniki. Lista zakupów pomija to, co już stoi w spiżarni. Zapis zostaje na telefonie.</p>
+          <ul class="facts">
+            <li>Plan na cały tydzień</li>
+            <li>Zakupy z porcji</li>
+            <li>Dane tylko na urządzeniu</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button" href="#podglad">Zobacz tydzień</a>
+            <a class="button button-quiet" href="#plan">Co jest w środku</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="/strona/photos/bowls.jpg" alt="Talerz z łososiem, kaszą i warzywami oraz miseczka pesto." width="1600" height="1067" />
+          <figcaption>Zdjęcie: <a href="https://unsplash.com/photos/1547592180-85f173990554">Unsplash</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="band" id="plan" aria-labelledby="plan-title">
+        <p class="eyebrow">Plan</p>
+        <h2 id="plan-title">Cztery posiłki, siedem dni.</h2>
+        <p class="section-lead">Wybierasz dzień i widzisz, co jest na śniadanie, obiad, kolację i przekąskę. Jutro i liczba zakupów stoją na górze planu.</p>
+        <ul class="cards">
+          <li>
+            <h3>Tydzień z góry</h3>
+            <p>Dzień kopiujesz na kolejny, a cały tydzień na następny. Puste miejsce zostaje puste, aż sam je wypełnisz.</p>
+          </li>
+          <li>
+            <h3>Dania ze składnikami</h3>
+            <p>Nazwa, czas, porcje i lista produktów. Ulubione zostają na wierzchu. Wariant dania zapisujesz obok oryginału.</p>
+          </li>
+          <li>
+            <h3>Zjedzone albo pominięte</h3>
+            <p>Posiłek oznaczasz jako zjedzony albo pomijasz go, bez kasowania całego dnia.</p>
+          </li>
+          <li>
+            <h3>Z planu na listę</h3>
+            <p>Zakupy liczą się na wybraną liczbę porcji i odejmują to, co już masz w domu.</p>
+          </li>
+          <li>
+            <h3>Spiżarnia pilnuje zapasu</h3>
+            <p>Produkty są w kategoriach. Gdy ilość spadnie poniżej progu, widać, że coś się kończy.</p>
+          </li>
+          <li>
+            <h3>Co da się ugotować</h3>
+            <p>W daniach odfiltrujesz te, na które składniki już leżą w spiżarni.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="split" id="spizarnia" aria-labelledby="pantry-title">
+        <figure>
+          <img src="/strona/photos/table.jpg" alt="Warzywa, sery i inne składniki ułożone w miseczkach." width="1600" height="1067" />
+          <figcaption>Zdjęcie: <a href="https://unsplash.com/photos/1498837167922-ddd27525d352">Unsplash</a></figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Spiżarnia</p>
+          <h2 id="pantry-title">Lista, która zna dom.</h2>
+          <p>Odhaczenie zakupów od razu dokłada produkt do spiżarni. Kupione czyścisz jednym ruchem. Kopię planu, dań i zapasów zabierasz plikiem JSON.</p>
+          <ul class="ticks">
+            <li>Warzywa, nabiał, sypkie i reszta mają własne grupy.</li>
+            <li>Próg „mało” pokazuje, co trzeba dokupić, zanim się skończy.</li>
+            <li>Porcje ustawiasz raz. Lista zakupów liczy się od tej liczby.</li>
+            <li>Przypomnienie na planie mówi, co jest jutro i ile zostało na liście.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="privacy" id="prywatnosc" aria-labelledby="privacy-title">
+        <div>
+          <p class="eyebrow">Prywatność</p>
+          <h2 id="privacy-title">Jadłospis nie wychodzi z telefonu.</h2>
+          <p>Nie ma konta ani chmury. Plan, dania, zakupy i spiżarnia zostają w aplikacji. Gdy zmieniasz telefon, przenosisz kopię plikiem.</p>
+        </div>
+        <ul>
+          <li>Zapis na urządzeniu</li>
+          <li>Eksport i import kopii</li>
+          <li>Przykładowy tydzień do wyczyszczenia</li>
+        </ul>
+      </section>
+
+      <section class="preview" id="podglad" aria-labelledby="preview-title">
+        <div class="preview-copy">
+          <p class="eyebrow">Podgląd</p>
+          <h2 id="preview-title">Tak wygląda jeden tydzień.</h2>
+          <p>To ta sama aplikacja, z przykładowymi daniami. Na dole telefonu przełączysz plan, dania, zakupy i spiżarnię.</p>
+        </div>
+        <div class="phone">
+          <div class="phone-ear" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <iframe id="demo-frame" title="Podgląd aplikacji Posiłki" src="/?demo=1"></iframe>
+          </div>
+          <div class="phone-chin" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Posiłki</strong>
+      <p>Plan tygodnia, dania, zakupy i spiżarnia. Zostają na telefonie.</p>
+    </footer>
+    <script src="/strona/nav.js"></script>
+  </body>
+</html>

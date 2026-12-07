@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#16352b"/>
+  <circle cx="32" cy="33" r="14" fill="#d7f36a"/>
+  <circle cx="32" cy="33" r="11.5" fill="#f4f7f2"/>
+  <circle cx="32" cy="33" r="6.5" stroke="#245744" stroke-width="1.5" fill="none"/>
+  <!-- fork -->
+  <rect x="11" y="16" width="1.8" height="10" rx="0.9" fill="#d7f36a"/>
+  <rect x="14" y="16" width="1.8" height="10" rx="0.9" fill="#d7f36a"/>
+  <rect x="17" y="16" width="1.8" height="10" rx="0.9" fill="#d7f36a"/>
+  <rect x="13.6" y="24" width="2.6" height="24" rx="1.3" fill="#d7f36a"/>
+  <!-- knife -->
+  <path d="M47 17l4 3.2-2.4 12.2H46L47 17z" fill="#d7f36a"/>
+  <rect x="46.7" y="30" width="2.6" height="18" rx="1.3" fill="#d7f36a"/>
+</svg>
